@@ -1,0 +1,1885 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookLumin · 북루민 — AI 인터랙티브 독서 플랫폼</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ======= SCROLL PROGRESS BAR ======= -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ======= BACK TO TOP ======= -->
+  <button id="backToTop" aria-label="맨 위로 이동">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- ======= NAV ======= -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">💡</span>
+        <span class="logo-text">Book<strong>Lumin</strong></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">핵심 기능</a></li>
+        <li><a href="#lineup">제품 라인업</a></li>
+        <li><a href="#roadmap">로드맵</a></li>
+        <li><a href="#healthcare">헬스케어</a></li>
+        <li><a href="#future">미래 확장</a></li>
+        <li><a href="#bm">수익 모델</a></li>
+        <li><a href="#status" class="nav-cta">개발 현황</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">핵심 기능</a>
+      <a href="#lineup">제품 라인업</a>
+      <a href="#roadmap">로드맵</a>
+      <a href="#healthcare">헬스케어</a>
+      <a href="#future">미래 확장</a>
+      <a href="#bm">수익 모델</a>
+      <a href="#status">개발 현황</a>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-bolt"></i> AI × 종이책 독서 혁명
+      </div>
+      <h1 class="hero-title">
+        종이책을 비추는 순간,<br />
+        <span class="gradient-text">책 속의 지식이</span><br />
+        살아 움직인다
+      </h1>
+      <p class="hero-sub">
+        북루민은 기존 스마트 램프의 감성 위에 양방향 생성형 AI와 멀티모달 기술을 더해,<br />
+        종이책을 읽는 모든 이에게 <strong>맞춤형 개인 AI 과외 선생님</strong>을 선물하는 인터랙티브 독서 플랫폼입니다.
+      </p>
+      <div class="hero-actions">
+        <a href="#features" class="btn-primary">핵심 기능 살펴보기 <i class="fa-solid fa-arrow-down"></i></a>
+        <a href="#roadmap" class="btn-secondary">로드맵 보기</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">4가지</span>
+          <span class="stat-label">오감 멀티모달 기능</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">RAG</span>
+          <span class="stat-label">팩트 검증 독서 AI</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">세상 모든 종이책 지원</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lamp Visual -->
+    <div class="hero-visual">
+      <div class="lamp-container">
+        <div class="lamp-glow"></div>
+        <div class="lamp-body">
+          <div class="lamp-head">
+            <div class="lamp-lens"></div>
+            <div class="lamp-beam"></div>
+          </div>
+          <div class="lamp-neck"></div>
+          <div class="lamp-base"></div>
+        </div>
+        <div class="book-scene">
+          <div class="book">
+            <div class="book-page left-page">
+              <div class="text-line"></div>
+              <div class="text-line short"></div>
+              <div class="text-line"></div>
+              <div class="text-line medium"></div>
+              <div class="text-line"></div>
+              <div class="text-line short"></div>
+              <div class="highlight-box"></div>
+            </div>
+            <div class="book-spine"></div>
+            <div class="book-page right-page">
+              <div class="text-line"></div>
+              <div class="text-line medium"></div>
+              <div class="text-line"></div>
+              <div class="text-line short"></div>
+              <div class="text-line"></div>
+              <div class="floating-card">
+                <i class="fa-solid fa-robot"></i>
+                <span>AI 분석 중...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>아래로 스크롤</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ======= ORIGIN ======= -->
+  <section id="origin">
+    <div class="container">
+      <div class="origin-inner">
+        <div class="origin-icon-wrap">
+          <div class="origin-icon"><i class="fa-solid fa-lightbulb"></i></div>
+        </div>
+        <div class="origin-text">
+          <h2 class="section-label">프로젝트의 시작</h2>
+          <h3>고민 끝에 우연히 발견한 스마트 램프에서 시작된 아이디어</h3>
+          <p>
+            책과 관련된 아이디어 개발을 위해 고민하던 중 우연히 알게 된 <strong>'스마트 램프'</strong>에서 결정적인 아이디어를 얻었습니다.
+            시중에 나와 있는 일방향적 독서 조명의 한계를 깨고,
+            생성형 AI 시대에 걸맞은 <strong>'양방향 대화형 학습 및 독서 몰입 기기'</strong>로 시장을 완전히 리뉴얼하고자 합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= TARGET USER ======= -->
+  <section id="target">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">타겟 사용자</span>
+        <h2>이런 분들을 위해 만들었습니다</h2>
+        <p>종이책을 사랑하지만 더 깊이 읽고 싶은 모든 독자</p>
+      </div>
+      <div class="target-blocks">
+
+        <!-- 학생 블록 -->
+        <div class="target-block target-block-student">
+          <div class="tb-top">
+            <div class="tb-emoji">🎓</div>
+            <div class="tb-label">01</div>
+          </div>
+          <h4 class="tb-title">학생 · 수험생</h4>
+          <p class="tb-desc">전공 서적, 교재를 읽으며 모르는 개념을 즉시 AI에게 질문하고 핵심 내용을 자동 요약·정리합니다.</p>
+          <div class="tb-tags">
+            <span><i class="fa-solid fa-magnifying-glass"></i> RAG 질문</span>
+            <span><i class="fa-solid fa-pen"></i> 개념 정리</span>
+            <span><i class="fa-solid fa-note-sticky"></i> 노트 자동화</span>
+          </div>
+          <div class="tb-use-case">
+            <div class="tb-uc-title">이런 상황에서</div>
+            <ul>
+              <li>교재 어려운 개념, 즉석에서 AI 설명 요청</li>
+              <li>시험 전 챕터 자동 요약·복습 카드 생성</li>
+              <li>손글씨 필기 인식 → 디지털 노트 정리</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 독서 애호가 블록 -->
+        <div class="target-block target-block-reader">
+          <div class="tb-top">
+            <div class="tb-emoji">📚</div>
+            <div class="tb-label">02</div>
+          </div>
+          <h4 class="tb-title">독서 애호가</h4>
+          <p class="tb-desc">소설 속 인물 관계, 세계관을 AR로 시각화하고 실시간 AI BGM으로 감정적 몰입을 극대화합니다.</p>
+          <div class="tb-tags">
+            <span><i class="fa-solid fa-diagram-project"></i> AR 관계도</span>
+            <span><i class="fa-solid fa-music"></i> AI BGM</span>
+            <span><i class="fa-solid fa-trophy"></i> 완독 퀘스트</span>
+          </div>
+          <div class="tb-use-case">
+            <div class="tb-uc-title">이런 상황에서</div>
+            <ul>
+              <li>소설 인물 관계도 AR 3D 시각화</li>
+              <li>장면 분위기에 맞는 AI 배경음악 자동 생성</li>
+              <li>책 탐험 지도로 완독률 극대화</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 직장인 블록 -->
+        <div class="target-block target-block-worker">
+          <div class="tb-top">
+            <div class="tb-emoji">💼</div>
+            <div class="tb-label">03</div>
+          </div>
+          <h4 class="tb-title">직장인 · 자기계발</h4>
+          <p class="tb-desc">경제·경영 서적을 읽으며 핵심 인사이트를 AI가 추출하고, 손글씨 메모와 연결해 지식 지도를 완성합니다.</p>
+          <div class="tb-tags">
+            <span><i class="fa-solid fa-lightbulb"></i> 인사이트 추출</span>
+            <span><i class="fa-solid fa-signature"></i> 손글씨 인식</span>
+            <span><i class="fa-solid fa-network-wired"></i> 지식 그래프</span>
+          </div>
+          <div class="tb-use-case">
+            <div class="tb-uc-title">이런 상황에서</div>
+            <ul>
+              <li>경영서 핵심 인사이트 자동 추출 및 저장</li>
+              <li>책 여백 메모, 포스트잇을 AI가 연결·정리</li>
+              <li>지식 그래프로 나만의 지식 지도 완성</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 학부모·어린이 블록 -->
+        <div class="target-block target-block-family">
+          <div class="tb-top">
+            <div class="tb-emoji">👨‍👩‍👧</div>
+            <div class="tb-label">04</div>
+          </div>
+          <h4 class="tb-title">학부모 · 어린이</h4>
+          <p class="tb-desc">아이와 함께 그림책·동화를 읽으며 AI 북 버디가 재미있게 내용을 설명하고 독서 습관을 길러줍니다.</p>
+          <div class="tb-tags">
+            <span><i class="fa-solid fa-robot"></i> AI 버디</span>
+            <span><i class="fa-solid fa-book-open"></i> 독서 습관</span>
+            <span><i class="fa-solid fa-child"></i> 전 연령 지원</span>
+          </div>
+          <div class="tb-use-case">
+            <div class="tb-uc-title">이런 상황에서</div>
+            <ul>
+              <li>동화 캐릭터 AI 버디가 실감나게 내용 구연</li>
+              <li>어려운 단어를 눈높이에 맞게 쉽게 설명</li>
+              <li>독서 퀘스트로 아이 스스로 완독 도전</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FEATURES PHOTO BANNER ======= -->
+  <div class="features-photo-banner reveal">
+    <img src="images/book-pages-closeup.jpg" alt="따뜻한 황금빛 조명 아래 펼쳐진 책의 클로즈업" loading="lazy" />
+    <div class="features-photo-overlay">
+      <p class="features-photo-caption">세상 모든 종이책이 AI와 연결됩니다</p>
+    </div>
+  </div>
+
+  <!-- ======= FEATURES ======= -->
+  <section id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">4대 핵심 기능</span>
+        <h2>오감 만족 멀티모달 스펙</h2>
+        <p>북루민이 종이책과 AI를 연결하는 4가지 방법</p>
+      </div>
+
+      <div class="features-grid">
+
+        <!-- Feature 1 -->
+        <article class="feature-card" data-index="1">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon icon-blue"><i class="fa-solid fa-comments"></i></div>
+            <span class="feature-badge">① 대화</span>
+          </div>
+          <h3>팩트 기반 양방향 대화</h3>
+          <p class="feature-tagline">할루시네이션 0%</p>
+          <p class="feature-desc">
+            카메라가 실시간으로 읽어 들인 <strong>현재 펼쳐진 페이지의 실제 원본 텍스트</strong> 안에서만 답변하도록 철저히 통제합니다.
+            RAG 기술을 적용하여 전공 서적이나 소설 속 어떤 질문도 100% 신뢰할 수 있는 정확한 답변을 제공합니다.
+          </p>
+          <div class="feature-demo">
+            <div class="chat-bubble user">이 문장의 속뜻이 뭐야? 🤔</div>
+            <div class="chat-bubble ai"><i class="fa-solid fa-robot"></i> 책 본문 기준으로 정확히 분석해 드릴게요!</div>
+          </div>
+          <ul class="feature-tags"><li>RAG 기술</li><li>OCR 실시간</li><li>팩트 검증</li></ul>
+        </article>
+
+        <!-- Feature 2 -->
+        <article class="feature-card" data-index="2">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon icon-purple"><i class="fa-solid fa-book-open"></i></div>
+            <span class="feature-badge">② 노트</span>
+          </div>
+          <h3>대화형 독서노트 확장</h3>
+          <p class="feature-tagline">지식의 개인화</p>
+          <p class="feature-desc">
+            책 본문뿐만 아니라 사용자가 책 옆에 연필로 끄적인 <strong>손글씨 메모, 포스트잇 감상평</strong>까지 카메라로 함께 인식하고 축적합니다.
+            AI가 당신의 생각을 기억하고 연결하는 고차원적 독서 노트를 완성합니다.
+          </p>
+          <div class="feature-demo note-demo">
+            <div class="sticky-note">📝 3장 - 이 부분이 왜 이렇게 전개되지?</div>
+            <div class="ai-connection"><i class="fa-solid fa-arrow-down"></i><span>AI가 연결 발견!</span></div>
+            <div class="sticky-note connected">💡 7장의 이 장면과 연결됩니다</div>
+          </div>
+          <ul class="feature-tags"><li>손글씨 인식</li><li>맥락 연결</li><li>지식 그래프</li></ul>
+        </article>
+
+        <!-- Feature 3 -->
+        <article class="feature-card" data-index="3">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon icon-green"><i class="fa-solid fa-music"></i></div>
+            <span class="feature-badge">③ BGM</span>
+          </div>
+          <h3>맥락 맞춤형 실시간 AI BGM</h3>
+          <p class="feature-tagline">청각적 몰입</p>
+          <p class="feature-desc">
+            독서 속도와 현재 페이지의 <strong>장르·감정선·분위기</strong>를 AI가 실시간 분석하여 그 장면에 딱 맞는 배경음악과 효과음을 자동으로 생성합니다.
+          </p>
+          <div class="feature-demo bgm-demo">
+            <div class="bgm-scene">
+              <div class="bgm-item active">
+                <i class="fa-solid fa-bolt"></i><span>긴박한 전투 장면</span>
+                <div class="sound-wave"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+              <div class="bgm-item">
+                <i class="fa-solid fa-cloud-rain"></i><span>잔잔한 사색 장면</span>
+                <div class="sound-wave"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+          <ul class="feature-tags"><li>감정 분석</li><li>AI 음악 생성</li><li>몰입감</li></ul>
+        </article>
+
+        <!-- Feature 4 -->
+        <article class="feature-card" data-index="4">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon icon-orange"><i class="fa-solid fa-eye"></i></div>
+            <span class="feature-badge">④ AR</span>
+          </div>
+          <h3>비주얼 가이드 & AR 오버레이</h3>
+          <p class="feature-tagline">시각적 몰입</p>
+          <p class="feature-desc">
+            스마트폰 화면(AR)이나 실물 램프 조명 제어를 통해 사용자의 시선과 이해를 돕는 <strong>페이스메이커 역할</strong>을 수행합니다.
+            인물 관계도, 세계관 일러스트, 경제 그래프 등을 책 위에 가상의 3D 카드로 띄웁니다.
+          </p>
+          <div class="feature-demo ar-demo">
+            <div class="ar-card">
+              <div class="ar-card-header"><i class="fa-solid fa-users"></i> 인물 관계도</div>
+              <div class="ar-nodes">
+                <div class="ar-node main">주인공</div>
+                <div class="ar-line"></div>
+                <div class="ar-node sub">형제</div>
+                <div class="ar-line"></div>
+                <div class="ar-node sub2">조력자</div>
+              </div>
+            </div>
+          </div>
+          <ul class="feature-tags"><li>AR 오버레이</li><li>인물 관계도</li><li>스마트 조명</li></ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= 3대 공통 HW 스펙 배너 ======= -->
+  <div class="hw-spec-banner-wrap">
+    <div class="container">
+      <div class="hw-spec-banner">
+        <div class="hw-spec-title">
+          <i class="fa-solid fa-microchip"></i>
+          <div>
+            <strong>전 제품 라인 공통 탑재 — 3대 특수 광학 기술</strong>
+            <span>키즈·영&어덜트·시니어 모든 라인에 기본 내장, 어떤 상황에서도 완벽하게 작동합니다</span>
+          </div>
+        </div>
+        <div class="hw-spec-cards">
+
+          <div class="hw-spec-card">
+            <div class="hw-spec-card-icon ir-struct">
+              <i class="fa-solid fa-wave-square"></i>
+            </div>
+            <div class="hw-spec-card-body">
+              <div class="hw-spec-card-tag">상황 ① 책 굴곡</div>
+              <h4>IR 구조광 스캐너</h4>
+              <p>격자 패턴 적외선을 책 표면에 투사해 제본 굴곡·휨을 3D로 계산하고, OCR 인식 전 이미지를 <strong>자동 평탄화 보정</strong>합니다. 아무리 두꺼운 책도 완벽하게 읽습니다.</p>
+              <div class="hw-spec-card-tech"><span>Structured Light</span><span>3D 표면 계산</span><span>자동 평탄화</span></div>
+            </div>
+          </div>
+
+          <div class="hw-spec-card">
+            <div class="hw-spec-card-icon ir-light">
+              <i class="fa-solid fa-eye-slash"></i>
+            </div>
+            <div class="hw-spec-card-body">
+              <div class="hw-spec-card-tag">상황 ② 어두운 환경</div>
+              <h4>IR 적외선 조명</h4>
+              <p>사람 눈에는 완전히 보이지 않는 <strong>적외선(IR) 빛</strong>으로 카메라가 책을 인식합니다. 칠흑 같은 어둠 속에서도 주변 환경에 전혀 영향을 주지 않고 독서 AI가 작동합니다.</p>
+              <div class="hw-spec-card-tech"><span>850nm IR LED</span><span>IR 전용 센서</span><span>무가시광 촬영</span></div>
+            </div>
+          </div>
+
+          <div class="hw-spec-card">
+            <div class="hw-spec-card-icon directional">
+              <i class="fa-solid fa-compress"></i>
+            </div>
+            <div class="hw-spec-card-body">
+              <div class="hw-spec-card-tag">상황 ③ 취침 중 방해 방지</div>
+              <h4>초지향성 독서 조명</h4>
+              <p>빛이 책면 밖으로 <strong>90° 이상 퍼지지 않도록</strong> 정밀 루버(차광판)를 설계했습니다. 옆 사람이 자는 상황에서도 빛이 새어나가지 않아 완전히 방해 없는 독서가 가능합니다.</p>
+              <div class="hw-spec-card-tech"><span>정밀 루버 설계</span><span>지향각 90° 이하</span><span>빛 누출 Zero</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= IMAGE BREAK 1 : 노트 필기 장면 ======= -->
+  <div class="img-break">
+    <div class="img-break-inner">
+      <div class="img-break-photo">
+        <img src="images/note-writing-lamp.jpg" alt="스탠드 조명 아래 독서 노트를 필기하는 장면" loading="lazy" />
+      </div>
+      <div class="img-break-text">
+        <p class="img-break-label">북루민이 만드는 경험</p>
+        <h3>"당신의 생각도,<br/>손글씨도 모두<br/>AI가 기억합니다"</h3>
+        <p>책 옆에 끄적인 메모, 포스트잇 감상평 — 북루민은 당신만의 독서 언어를 빠짐없이 인식하고 연결해 고차원적 지식 지도를 완성합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= PRODUCT LINEUP (3종) ======= -->
+  <section id="lineup">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">타겟별 제품 라인업</span>
+        <h2>나를 위한 북루민을 선택하세요</h2>
+        <p>키즈·영&어덜트·시니어, 세 가지 맞춤형 제품 라인</p>
+      </div>
+
+      <div class="lineup-tabs">
+        <button class="lineup-tab active" data-tab="kids">
+          <span class="lineup-tab-icon">🧒</span>
+          <span>키즈</span>
+        </button>
+        <button class="lineup-tab" data-tab="adult">
+          <span class="lineup-tab-icon">🧑‍💻</span>
+          <span>영&어덜트</span>
+        </button>
+        <button class="lineup-tab" data-tab="senior">
+          <span class="lineup-tab-icon">👴</span>
+          <span>시니어</span>
+        </button>
+      </div>
+
+      <!-- 키즈 라인 -->
+      <div class="lineup-panel active" id="tab-kids">
+        <div class="lineup-card lineup-kids">
+          <div class="lineup-visual">
+            <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" width="160" height="200">
+              <!-- 둥글둥글 램프 바디 -->
+              <ellipse cx="100" cy="90" rx="62" ry="64" fill="#fff" stroke="#fda4af" stroke-width="2.5"/>
+              <ellipse cx="100" cy="90" rx="50" ry="52" fill="#fff0f3"/>
+              <!-- 렌즈 -->
+              <circle cx="100" cy="100" r="22" fill="#fecdd3" stroke="#fb7185" stroke-width="2"/>
+              <circle cx="100" cy="100" r="14" fill="#fda4af"/>
+              <circle cx="93" cy="93" r="4" fill="#fff" opacity="0.6"/>
+              <!-- 빛 광선 -->
+              <ellipse cx="100" cy="168" rx="48" ry="14" fill="rgba(253,164,175,0.18)"/>
+              <!-- 넥 -->
+              <rect x="94" y="152" width="12" height="36" rx="6" fill="#fda4af"/>
+              <!-- 베이스 -->
+              <rect x="64" y="183" width="72" height="16" rx="8" fill="#fda4af" stroke="#fb7185" stroke-width="1.5"/>
+              <!-- 귀여운 캐릭터 장식 (마스코트) -->
+              <circle cx="72" cy="68" r="10" fill="#fde68a" stroke="#f59e0b" stroke-width="1.5"/>
+              <circle cx="70" cy="66" r="2" fill="#1c1a17"/>
+              <circle cx="74" cy="66" r="2" fill="#1c1a17"/>
+              <path d="M69 70 Q72 73 75 70" stroke="#1c1a17" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+              <!-- 별 장식 -->
+              <text x="118" y="58" font-size="16" fill="#fb7185" opacity="0.8">✦</text>
+              <text x="55" y="105" font-size="12" fill="#fda4af" opacity="0.9">✧</text>
+              <text x="130" y="95" font-size="10" fill="#f9a8d4" opacity="0.8">★</text>
+              <!-- 책 -->
+              <rect x="30" y="200" width="140" height="28" rx="5" fill="#fde8ef"/>
+              <rect x="34" y="204" width="64" height="20" rx="3" fill="#fff9fa"/>
+              <rect x="100" y="204" width="66" height="20" rx="3" fill="#fef9fb"/>
+              <rect x="97" y="203" width="6" height="22" rx="2" fill="#f9a8d4"/>
+            </svg>
+          </div>
+          <div class="lineup-info">
+            <div class="lineup-badge kids-badge">🧒 키즈 라인</div>
+            <h3>BookLumin <span>Kids</span></h3>
+            <p class="lineup-concept">
+              <i class="fa-solid fa-circle-info"></i> <strong>디자인 컨셉:</strong> 둥글둥글하고 안전한 디자인, 친근한 파스텔톤 및 화이트 컬러
+            </p>
+            <div class="lineup-features">
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon kids-icon"><i class="fa-solid fa-dragon"></i></div>
+                <div>
+                  <strong>마스코트 캐릭터 피규어</strong>
+                  <span>탈부착 가능한 귀여운 마스코트 캐릭터 피규어 부착 요소</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon kids-icon"><i class="fa-solid fa-hat-wizard"></i></div>
+                <div>
+                  <strong>동화 구연 특화 AI 버디</strong>
+                  <span>요정·동물 캐릭터 AI 버디가 그림책과 동화를 생생하게 들려줌</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon kids-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div>
+                  <strong>안전 설계</strong>
+                  <span>부드러운 소재, 라운드 코너, 어린이 안전 기준 적용</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon kids-icon"><i class="fa-solid fa-gamepad"></i></div>
+                <div>
+                  <strong>독서 퀘스트 게임</strong>
+                  <span>책 속 단어를 발견하면 지식 카드가 해금되는 게임 요소</span>
+                </div>
+              </div>
+            </div>
+            <div class="lineup-colors">
+              <span class="lineup-color-label">대표 컬러</span>
+              <div class="color-dots">
+                <div class="color-dot" style="background:#fda4af" title="파스텔 핑크"></div>
+                <div class="color-dot" style="background:#fed7aa" title="파스텔 피치"></div>
+                <div class="color-dot" style="background:#bbf7d0" title="파스텔 민트"></div>
+                <div class="color-dot" style="background:#e0f2fe" title="파스텔 블루"></div>
+                <div class="color-dot" style="background:#ffffff; border: 2px solid #fda4af" title="화이트"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 영&어덜트 라인 -->
+      <div class="lineup-panel" id="tab-adult">
+        <div class="lineup-card lineup-adult">
+          <div class="lineup-visual">
+            <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" width="160" height="200">
+              <!-- 메탈릭 슬림 바디 -->
+              <rect x="70" y="30" width="60" height="100" rx="12" fill="#374151" stroke="#6b7280" stroke-width="1.5"/>
+              <rect x="76" y="38" width="48" height="78" rx="8" fill="#1f2937"/>
+              <!-- 카메라 렌즈 링 -->
+              <circle cx="100" cy="77" r="22" fill="#111827" stroke="#4b5563" stroke-width="2"/>
+              <circle cx="100" cy="77" r="15" fill="#030712" stroke="#374151" stroke-width="1.5"/>
+              <circle cx="100" cy="77" r="9" fill="#1e40af" opacity="0.7"/>
+              <circle cx="95" cy="72" r="3" fill="#fff" opacity="0.3"/>
+              <!-- RGB 앰비언트 라이트 (하단) -->
+              <defs>
+                <linearGradient id="rgbGrad" x1="70" y1="128" x2="130" y2="128" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#7c3aed"/>
+                  <stop offset="40%" stop-color="#2563eb"/>
+                  <stop offset="80%" stop-color="#059669"/>
+                  <stop offset="100%" stop-color="#e8820c"/>
+                </linearGradient>
+              </defs>
+              <rect x="72" y="126" width="56" height="6" rx="3" fill="url(#rgbGrad)" opacity="0.85"/>
+              <!-- 넥 -->
+              <rect x="95" y="132" width="10" height="40" rx="5" fill="#374151"/>
+              <!-- 베이스 -->
+              <rect x="60" y="168" width="80" height="14" rx="7" fill="#374151" stroke="#4b5563" stroke-width="1.5"/>
+              <!-- RGB 빛 산란 -->
+              <ellipse cx="100" cy="175" rx="55" ry="10" fill="rgba(124,58,237,0.12)"/>
+              <!-- 텍스트 버튼 -->
+              <rect x="78" y="40" width="44" height="5" rx="2.5" fill="#374151"/>
+              <rect x="82" y="48" width="8" height="8" rx="2" fill="#4b5563"/>
+              <rect x="93" y="48" width="8" height="8" rx="2" fill="#4b5563"/>
+              <rect x="104" y="48" width="8" height="8" rx="2" fill="#4b5563"/>
+              <!-- 책 -->
+              <rect x="28" y="200" width="144" height="28" rx="4" fill="#1f2937"/>
+              <rect x="32" y="204" width="66" height="20" rx="3" fill="#111827"/>
+              <rect x="100" y="204" width="68" height="20" rx="3" fill="#0f172a"/>
+              <rect x="98" y="203" width="4" height="22" rx="1.5" fill="#374151"/>
+            </svg>
+          </div>
+          <div class="lineup-info">
+            <div class="lineup-badge adult-badge">🧑‍💻 영&어덜트 라인</div>
+            <h3>BookLumin <span>Pro</span></h3>
+            <p class="lineup-concept">
+              <i class="fa-solid fa-circle-info"></i> <strong>디자인 컨셉:</strong> 미니멀 메탈 소재, 스페이스 그레이 및 블랙 중심의 세련된 스타일
+            </p>
+            <div class="lineup-features">
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon adult-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                <div>
+                  <strong>데스크테리어 RGB 앰비언트</strong>
+                  <span>독서 분위기와 책의 감정선에 맞춘 RGB 무드등 실시간 제어</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon adult-icon"><i class="fa-solid fa-brain"></i></div>
+                <div>
+                  <strong>고차원 독서 토론 AI</strong>
+                  <span>단순 요약을 넘어 비판적 사고, 관점 비교, 심층 토론 지원</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon adult-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <div>
+                  <strong>프리미엄 스킨 지원</strong>
+                  <span>출판사·작가 협업 오피셜 스킨으로 세계관 완전 몰입</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon adult-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <div>
+                  <strong>독서 인사이트 대시보드</strong>
+                  <span>독서 통계, 지식 그래프, 북 퀘스트 현황 시각화</span>
+                </div>
+              </div>
+            </div>
+            <div class="lineup-colors">
+              <span class="lineup-color-label">대표 컬러</span>
+              <div class="color-dots">
+                <div class="color-dot" style="background:#1f2937" title="스페이스 블랙"></div>
+                <div class="color-dot" style="background:#374151" title="스페이스 그레이"></div>
+                <div class="color-dot" style="background:#6b7280" title="실버"></div>
+                <div class="color-dot" style="background:#1e40af" title="딥 블루"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 시니어 라인 -->
+      <div class="lineup-panel" id="tab-senior">
+        <div class="lineup-card lineup-senior">
+          <div class="lineup-visual">
+            <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" width="160" height="200">
+              <!-- 원목 우드톤 바디 -->
+              <rect x="60" y="28" width="80" height="108" rx="18" fill="#92400e"/>
+              <rect x="66" y="34" width="68" height="96" rx="13" fill="#d97706"/>
+              <!-- 우드 결 패턴 -->
+              <line x1="68" y1="50" x2="132" y2="50" stroke="#b45309" stroke-width="0.8" opacity="0.5"/>
+              <line x1="68" y1="62" x2="132" y2="62" stroke="#b45309" stroke-width="0.8" opacity="0.5"/>
+              <line x1="68" y1="74" x2="132" y2="74" stroke="#b45309" stroke-width="0.8" opacity="0.5"/>
+              <line x1="68" y1="86" x2="132" y2="86" stroke="#b45309" stroke-width="0.8" opacity="0.5"/>
+              <line x1="68" y1="98" x2="132" y2="98" stroke="#b45309" stroke-width="0.8" opacity="0.5"/>
+              <!-- 황색 아이케어 렌즈 -->
+              <circle cx="100" cy="80" r="24" fill="#78350f" stroke="#92400e" stroke-width="2"/>
+              <circle cx="100" cy="80" r="16" fill="#fef3c7" opacity="0.9"/>
+              <circle cx="100" cy="80" r="10" fill="#fde68a"/>
+              <circle cx="95" cy="75" r="3" fill="#fff" opacity="0.5"/>
+              <!-- 따뜻한 황색 빛 -->
+              <defs>
+                <radialGradient id="warmLight" cx="50%" cy="0%" r="80%">
+                  <stop offset="0%" stop-color="#fde68a" stop-opacity="0.6"/>
+                  <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <ellipse cx="100" cy="170" rx="70" ry="20" fill="url(#warmLight)"/>
+              <!-- 넥 -->
+              <rect x="93" y="136" width="14" height="38" rx="7" fill="#92400e"/>
+              <!-- 베이스 - 원목 스타일 -->
+              <rect x="54" y="170" width="92" height="18" rx="9" fill="#92400e" stroke="#78350f" stroke-width="1.5"/>
+              <line x1="56" y1="176" x2="144" y2="176" stroke="#78350f" stroke-width="0.7" opacity="0.6"/>
+              <!-- 돋보기 버튼 아이콘 -->
+              <circle cx="76" cy="44" r="8" fill="#78350f" stroke="#b45309" stroke-width="1"/>
+              <text x="72" y="48" font-size="8" fill="#fde68a">🔍</text>
+              <!-- 책 -->
+              <rect x="26" y="200" width="148" height="28" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+              <rect x="30" y="204" width="68" height="20" rx="3" fill="#fffbeb"/>
+              <rect x="100" y="204" width="70" height="20" rx="3" fill="#fef9e7"/>
+              <rect x="97" y="202" width="6" height="24" rx="2.5" fill="#d97706"/>
+            </svg>
+          </div>
+          <div class="lineup-info">
+            <div class="lineup-badge senior-badge">👴 시니어 라인</div>
+            <h3>BookLumin <span>Warm</span></h3>
+            <p class="lineup-concept">
+              <i class="fa-solid fa-circle-info"></i> <strong>디자인 컨셉:</strong> 클래식한 원목 우드톤 바디, 안락한 서재 가구 느낌의 고풍스러운 디자인
+            </p>
+            <div class="lineup-features">
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon senior-icon"><i class="fa-solid fa-sun"></i></div>
+                <div>
+                  <strong>황색광 아이케어 LED</strong>
+                  <span>눈 피로 저감을 위한 따뜻한 황색광 및 전문 아이케어 조명 적용</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon senior-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                <div>
+                  <strong>화면 확대 돋보기 연동</strong>
+                  <span>디지털 돋보기 기능으로 작은 글씨도 편하게, 폰트 크기 자유 조절</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon senior-icon"><i class="fa-solid fa-heart"></i></div>
+                <div>
+                  <strong>정서적 말동무 AI</strong>
+                  <span>다정하고 친근한 말투로 대화하는 정서적 동반자 AI 탑재</span>
+                </div>
+              </div>
+              <div class="lineup-feat">
+                <div class="lineup-feat-icon senior-icon"><i class="fa-solid fa-volume-high"></i></div>
+                <div>
+                  <strong>음성 독서 지원</strong>
+                  <span>책 내용을 또렷하고 듣기 편한 TTS로 읽어주는 귀로 듣는 독서</span>
+                </div>
+              </div>
+            </div>
+            <div class="lineup-colors">
+              <span class="lineup-color-label">대표 컬러</span>
+              <div class="color-dots">
+                <div class="color-dot" style="background:#92400e" title="다크 우드"></div>
+                <div class="color-dot" style="background:#d97706" title="미디엄 우드"></div>
+                <div class="color-dot" style="background:#fef3c7" title="크림"></div>
+                <div class="color-dot" style="background:#fde68a" title="황색 아이케어"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= DATA STRATEGY ======= -->
+  <section id="data">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">데이터 전략</span>
+        <h2>지속 가능한 데이터 축적</h2>
+        <p>저작권 리스크 0% — 합법적 집단지성 플랫폼</p>
+      </div>
+
+      <div class="data-layout">
+        <!-- SVG 일러스트 -->
+        <div class="data-illust">
+          <svg viewBox="0 0 300 320" fill="none" xmlns="http://www.w3.org/2000/svg" class="data-svg">
+            <circle cx="150" cy="160" r="130" fill="url(#dataCircle)" opacity="0.08"/>
+            <defs>
+              <radialGradient id="dataCircle" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#e8820c"/>
+                <stop offset="100%" stop-color="#7c3aed"/>
+              </radialGradient>
+            </defs>
+            <rect x="108" y="28" width="84" height="58" rx="12" fill="#fff7ed" stroke="#e8820c" stroke-width="2"/>
+            <circle cx="150" cy="57" r="18" fill="#fef3c7" stroke="#e8820c" stroke-width="1.5"/>
+            <circle cx="150" cy="57" r="10" fill="#f5a623"/>
+            <circle cx="150" cy="57" r="5" fill="#fff" opacity="0.6"/>
+            <rect x="122" y="36" width="10" height="6" rx="2" fill="#fde68a"/>
+            <line x1="120" y1="57" x2="180" y2="57" stroke="#e8820c" stroke-width="1" stroke-dasharray="3 3" opacity="0.5">
+              <animate attributeName="stroke-dashoffset" values="0;-12" dur="0.8s" repeatCount="indefinite"/>
+            </line>
+            <line x1="150" y1="88" x2="150" y2="118" stroke="#d1c4b0" stroke-width="2" stroke-dasharray="4 3"/>
+            <polygon points="144,116 150,128 156,116" fill="#d1c4b0"/>
+            <rect x="108" y="130" width="84" height="58" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+            <rect x="126" y="148" width="48" height="22" rx="6" fill="#ddd6fe"/>
+            <text x="150" y="163" font-family="sans-serif" font-size="10" fill="#4c1d95" font-weight="700" text-anchor="middle">AI</text>
+            <line x1="118" y1="152" x2="108" y2="152" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="118" y1="162" x2="108" y2="162" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="182" y1="152" x2="192" y2="152" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="182" y1="162" x2="192" y2="162" stroke="#7c3aed" stroke-width="1.5"/>
+            <text x="150" y="200" font-family="sans-serif" font-size="8" fill="#7c3aed" text-anchor="middle" opacity="0.7">원본 즉시 파기 🔒</text>
+            <line x1="150" y1="208" x2="150" y2="238" stroke="#d1c4b0" stroke-width="2" stroke-dasharray="4 3"/>
+            <polygon points="144,236 150,248 156,236" fill="#d1c4b0"/>
+            <rect x="90" y="250" width="120" height="58" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+            <circle cx="130" cy="274" r="10" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+            <circle cx="155" cy="265" r="8" fill="#a7f3d0" stroke="#059669" stroke-width="1.5"/>
+            <circle cx="175" cy="278" r="9" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+            <line x1="130" y1="274" x2="155" y2="265" stroke="#059669" stroke-width="1.2" opacity="0.7"/>
+            <line x1="155" y1="265" x2="175" y2="278" stroke="#059669" stroke-width="1.2" opacity="0.7"/>
+            <line x1="130" y1="274" x2="175" y2="278" stroke="#059669" stroke-width="1" opacity="0.5" stroke-dasharray="2 2"/>
+            <text x="150" y="300" font-family="sans-serif" font-size="8" fill="#065f46" text-anchor="middle" font-weight="600">지식 맵 누적</text>
+            <circle cx="58" cy="278" r="14" fill="#fff7ed" stroke="#e8820c" stroke-width="1.5"/>
+            <text x="58" y="283" font-family="sans-serif" font-size="12" text-anchor="middle">👤</text>
+            <circle cx="242" cy="278" r="14" fill="#fff7ed" stroke="#e8820c" stroke-width="1.5"/>
+            <text x="242" y="283" font-family="sans-serif" font-size="12" text-anchor="middle">👤</text>
+            <line x1="72" y1="278" x2="90" y2="278" stroke="#e8820c" stroke-width="1.2" stroke-dasharray="3 2" opacity="0.6"/>
+            <line x1="210" y1="278" x2="228" y2="278" stroke="#e8820c" stroke-width="1.2" stroke-dasharray="3 2" opacity="0.6"/>
+            <text x="44" y="180" font-family="sans-serif" font-size="14" opacity="0.4">✨</text>
+            <text x="240" y="130" font-family="sans-serif" font-size="12" opacity="0.35">💡</text>
+            <text x="55" y="80" font-family="sans-serif" font-size="11" opacity="0.3">📚</text>
+          </svg>
+        </div>
+
+        <!-- Flow steps -->
+        <div class="data-steps">
+          <div class="data-step">
+            <div class="data-step-num">01</div>
+            <div class="data-step-icon"><i class="fa-solid fa-camera"></i></div>
+            <div class="data-step-body">
+              <h4>실시간 스캔</h4>
+              <p>카메라로 책 페이지를 비추면 OCR이 즉시 텍스트 인식</p>
+            </div>
+          </div>
+          <div class="data-step-connector"><i class="fa-solid fa-arrow-down"></i></div>
+          <div class="data-step">
+            <div class="data-step-num">02</div>
+            <div class="data-step-icon purple"><i class="fa-solid fa-robot"></i></div>
+            <div class="data-step-body">
+              <h4>AI 연산 후 유예기간 보관</h4>
+              <p>원본 텍스트는 AI 연산에 사용된 후 <strong>개인 보관함에 유예기간 동안 저장</strong>되며, 기간 만료 시 자동 파기됩니다.</p>
+            </div>
+          </div>
+          <div class="data-step-connector"><i class="fa-solid fa-arrow-down"></i></div>
+          <div class="data-step highlight-step">
+            <div class="data-step-num green">03</div>
+            <div class="data-step-icon green"><i class="fa-solid fa-database"></i></div>
+            <div class="data-step-body">
+              <h4>지식 맵 축적</h4>
+              <p>AI가 가공한 팩트 · 인물 도감 · BGM 태그만 서버에 누적</p>
+            </div>
+          </div>
+          <div class="data-step-connector"><i class="fa-solid fa-arrow-down"></i></div>
+          <div class="data-step">
+            <div class="data-step-num">04</div>
+            <div class="data-step-icon orange"><i class="fa-solid fa-users"></i></div>
+            <div class="data-step-body">
+              <h4>집단지성 완성</h4>
+              <p>사용자가 늘수록 자동으로 AI 가이드 & BGM이 풍부해지는 선순환</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="data-badges">
+        <div class="data-badge"><i class="fa-solid fa-shield-halved"></i><span>저작권 리스크 Zero</span></div>
+        <div class="data-badge"><i class="fa-solid fa-clock"></i><span>유예기간 후 자동 파기</span></div>
+        <div class="data-badge"><i class="fa-solid fa-chart-line"></i><span>자동 데이터 누적</span></div>
+        <div class="data-badge"><i class="fa-solid fa-globe"></i><span>합법적 집단지성</span></div>
+      </div>
+
+      <!-- 보관 등급 카드 -->
+      <div class="retention-section">
+        <div class="retention-header">
+          <i class="fa-solid fa-box-archive"></i>
+          <div>
+            <h4>원본 보관 유예기간 정책</h4>
+            <p>사용자가 개인적으로 소유하고 싶은 원본 내용을 등급에 따라 일정 기간 보관한 후 자동으로 파기합니다.</p>
+          </div>
+        </div>
+        <div class="retention-cards">
+          <div class="retention-card">
+            <div class="retention-tier free">무료</div>
+            <div class="retention-days">1<span>일</span></div>
+            <p>기본 제공 보관 기간</p>
+            <div class="retention-bar">
+              <div class="retention-fill" style="width:14%"></div>
+            </div>
+          </div>
+          <div class="retention-card featured">
+            <div class="retention-tier standard">스탠다드</div>
+            <div class="retention-days">7<span>일</span></div>
+            <p>구독형 유료 플랜</p>
+            <div class="retention-bar">
+              <div class="retention-fill" style="width:50%"></div>
+            </div>
+          </div>
+          <div class="retention-card">
+            <div class="retention-tier premium">프리미엄</div>
+            <div class="retention-days">14<span>일</span></div>
+            <p>헤비 리더를 위한 플랜</p>
+            <div class="retention-bar">
+              <div class="retention-fill" style="width:100%"></div>
+            </div>
+          </div>
+        </div>
+        <p class="retention-note"><i class="fa-solid fa-circle-info"></i> 보관 기간이 만료되면 원본 데이터는 <strong>자동으로 완전 파기</strong>되며 복구가 불가능합니다. AI가 가공한 지식 맵은 별도로 유지됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= IMAGE BREAK 0 : 스마트 램프 ======= -->
+  <div class="img-break img-break-accent">
+    <div class="img-break-inner">
+      <div class="img-break-photo img-break-photo-sm">
+        <img src="images/smart-lamp-book.jpg" alt="책 위를 비추는 스마트 램프" loading="lazy" />
+      </div>
+      <div class="img-break-text">
+        <p class="img-break-label">영감의 원천</p>
+        <h3>"책을 위한 아이디어를 찾던 중<br/>우연히 만난 스마트 램프"</h3>
+        <p>스마트 램프가 책을 비추는 그 단순한 장면이, 북루민의 시작이었습니다. 이제 그 빛 아래 AI가 함께합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= ROADMAP (3단계) ======= -->
+  <section id="roadmap">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">개발 로드맵</span>
+        <h2>세 단계의 출시 전략</h2>
+        <p>가볍게 검증하고, 고도화하고, 크게 완성한다</p>
+      </div>
+
+      <div class="roadmap-timeline">
+
+        <!-- 1단계 -->
+        <div class="roadmap-step">
+          <div class="roadmap-step-connector">
+            <div class="roadmap-step-dot dot-stage1"></div>
+            <div class="roadmap-step-line"></div>
+          </div>
+          <div class="roadmap-card roadmap-card-new">
+            <div class="roadmap-card-num stage1">1단계</div>
+            <div class="roadmap-card-icon">
+              <svg viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg" width="90" height="120">
+                <!-- 반사경 거치대 -->
+                <rect x="50" y="100" width="5" height="40" rx="2.5" fill="#d4ccc0"/>
+                <rect x="36" y="136" width="33" height="8" rx="4" fill="#c4bbb0"/>
+                <!-- 폰 바디 -->
+                <rect x="10" y="20" width="44" height="78" rx="8" fill="#f0ece4" stroke="#d4ccc0" stroke-width="2"/>
+                <rect x="15" y="28" width="34" height="56" rx="5" fill="#fff9f0"/>
+                <!-- 카메라 -->
+                <circle cx="32" cy="56" r="10" fill="#fef3c7" stroke="#e8820c" stroke-width="1.5"/>
+                <circle cx="32" cy="56" r="6" fill="#f5a623"/>
+                <!-- 반사경 45도 미러 -->
+                <rect x="56" y="50" width="40" height="6" rx="3" fill="#c8d4e0" stroke="#93a3b4" stroke-width="1" transform="rotate(-45 56 50)"/>
+                <!-- 책 아래 -->
+                <rect x="10" y="106" width="100" height="16" rx="3" fill="#e8dcc8"/>
+                <rect x="14" y="109" width="44" height="10" rx="2" fill="#fffef9"/>
+                <rect x="60" y="109" width="44" height="10" rx="2" fill="#faf8f2"/>
+                <!-- AI bubble -->
+                <rect x="60" y="22" width="52" height="20" rx="5" fill="#fff7ed" stroke="#e8820c" stroke-width="1"/>
+                <text x="86" y="35" font-family="sans-serif" font-size="7" fill="#92400e" text-anchor="middle" font-weight="600">앱 즉시 구동 ✨</text>
+                <!-- 스캔 라인 -->
+                <line x1="14" y1="56" x2="50" y2="56" stroke="#e8820c" stroke-width="1.2" stroke-dasharray="3 2" opacity="0.6">
+                  <animate attributeName="y1" values="35;70;35" dur="2s" repeatCount="indefinite"/>
+                  <animate attributeName="y2" values="35;70;35" dur="2s" repeatCount="indefinite"/>
+                </line>
+              </svg>
+            </div>
+            <div class="roadmap-card-body">
+              <h3>앱 + 반사경 거치대</h3>
+              <p class="roadmap-sub">즉시 검증 가능한 초가성비 형태</p>
+              <p class="roadmap-desc">스마트폰 전면 카메라에 45도 반사경을 씌워 바닥의 책을 인식하는 방식. 웹앱 프로토타입으로 즉시 시장 반응을 검증합니다.</p>
+              <div class="roadmap-tags">
+                <span>Flutter</span><span>OpenCV</span><span>Gemini API</span><span>MediaPipe</span>
+              </div>
+              <div class="roadmap-hw-spec">
+                <span class="rhs-label">공통 광학</span>
+                <span class="rhs-tag ir"><i class="fa-solid fa-wave-square"></i> IR 구조광</span>
+                <span class="rhs-tag ir"><i class="fa-solid fa-eye-slash"></i> IR 적외선</span>
+                <span class="rhs-tag dir"><i class="fa-solid fa-compress"></i> 초지향성</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="roadmap-arrow-between">
+          <i class="fa-solid fa-arrow-right"></i>
+          <span>시장 검증 후</span>
+        </div>
+
+        <!-- 2단계 -->
+        <div class="roadmap-step">
+          <div class="roadmap-step-connector">
+            <div class="roadmap-step-dot dot-stage2"></div>
+            <div class="roadmap-step-line"></div>
+          </div>
+          <div class="roadmap-card roadmap-card-new card-stage2">
+            <div class="roadmap-card-num stage2">2단계</div>
+            <div class="roadmap-card-icon">
+              <svg viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg" width="90" height="120">
+                <!-- 링 라이트 원형 -->
+                <circle cx="60" cy="60" r="38" fill="none" stroke="#e8820c" stroke-width="7" opacity="0.7"/>
+                <circle cx="60" cy="60" r="38" fill="none" stroke="#fde68a" stroke-width="3" opacity="0.5"/>
+                <!-- 링 라이트 LED 점들 -->
+                <circle cx="60" cy="23" r="3" fill="#fde68a"/>
+                <circle cx="83" cy="30" r="2.5" fill="#fde68a"/>
+                <circle cx="97" cy="53" r="2.5" fill="#fde68a"/>
+                <circle cx="97" cy="67" r="2.5" fill="#fde68a"/>
+                <circle cx="83" cy="90" r="2.5" fill="#fde68a"/>
+                <circle cx="60" cy="97" r="3" fill="#fde68a"/>
+                <circle cx="37" cy="90" r="2.5" fill="#fde68a"/>
+                <circle cx="23" cy="67" r="2.5" fill="#fde68a"/>
+                <circle cx="23" cy="53" r="2.5" fill="#fde68a"/>
+                <circle cx="37" cy="30" r="2.5" fill="#fde68a"/>
+                <!-- 중앙 폰 카메라 -->
+                <circle cx="60" cy="60" r="20" fill="#f0ece4" stroke="#d4ccc0" stroke-width="1.5"/>
+                <circle cx="60" cy="60" r="12" fill="#fef3c7" stroke="#e8820c" stroke-width="1"/>
+                <circle cx="60" cy="60" r="7" fill="#f5a623"/>
+                <!-- 스탠드 기둥 -->
+                <rect x="56" y="98" width="8" height="36" rx="4" fill="#d4ccc0"/>
+                <!-- 베이스 -->
+                <rect x="38" y="130" width="44" height="10" rx="5" fill="#c4bbb0" stroke="#b4aaa0" stroke-width="1"/>
+                <!-- 책 -->
+                <rect x="8" y="148" width="104" height="14" rx="3" fill="#e8dcc8"/>
+              </svg>
+            </div>
+            <div class="roadmap-card-body">
+              <h3>스마트 링 라이트 스탠드</h3>
+              <p class="roadmap-sub">감성 독서 공간 조성</p>
+              <p class="roadmap-desc">스마트폰 후면 카메라로 항공샷을 촬영하며 은은한 LED 링 라이트로 책상을 감성적인 독서 공간으로 만드는 거치대 결합 형태.</p>
+              <div class="roadmap-tags stage2-tags">
+                <span>링 라이트</span><span>항공샷 촬영</span><span>LED 제어</span><span>거치대 HW</span>
+              </div>
+              <div class="roadmap-hw-spec">
+                <span class="rhs-label">공통 광학</span>
+                <span class="rhs-tag ir"><i class="fa-solid fa-wave-square"></i> IR 구조광</span>
+                <span class="rhs-tag ir"><i class="fa-solid fa-eye-slash"></i> IR 적외선</span>
+                <span class="rhs-tag dir"><i class="fa-solid fa-compress"></i> 초지향성</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="roadmap-arrow-between">
+          <i class="fa-solid fa-arrow-right"></i>
+          <span>하드웨어 고도화</span>
+        </div>
+
+        <!-- 3단계 -->
+        <div class="roadmap-step">
+          <div class="roadmap-step-connector">
+            <div class="roadmap-step-dot dot-stage3"></div>
+          </div>
+          <div class="roadmap-card roadmap-card-new card-stage3">
+            <div class="roadmap-card-num stage3">3단계</div>
+            <div class="roadmap-card-icon">
+              <svg viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg" width="90" height="120">
+                <!-- 일체형 램프 헤드 -->
+                <rect x="28" y="15" width="64" height="44" rx="14" fill="#e8e0d0" stroke="#c8bfb0" stroke-width="1.5"/>
+                <!-- 렌즈/카메라 -->
+                <circle cx="60" cy="33" r="13" fill="#fef3c7" stroke="#e8820c" stroke-width="1.5"/>
+                <circle cx="60" cy="33" r="8" fill="#f5a623"/>
+                <circle cx="56" cy="29" r="2.5" fill="#fff" opacity="0.5"/>
+                <!-- AR 빔 프로젝터 표시 -->
+                <polygon points="34,58 86,58 100,130 20,130" fill="url(#beamGradAR)" opacity="0.2"/>
+                <defs>
+                  <linearGradient id="beamGradAR" x1="60" y1="58" x2="60" y2="130" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#7c3aed" stop-opacity="1"/>
+                    <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <!-- 스피커 점 -->
+                <circle cx="38" cy="28" r="3" fill="#c8bfb0"/>
+                <circle cx="38" cy="38" r="3" fill="#c8bfb0"/>
+                <circle cx="82" cy="28" r="3" fill="#c8bfb0"/>
+                <circle cx="82" cy="38" r="3" fill="#c8bfb0"/>
+                <!-- 칩셋 표시 -->
+                <rect x="48" y="45" width="24" height="12" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+                <text x="60" y="54" font-family="sans-serif" font-size="6" fill="#4c1d95" text-anchor="middle" font-weight="700">AI</text>
+                <!-- 넥 -->
+                <rect x="56" y="59" width="8" height="44" rx="4" fill="#d4ccc0"/>
+                <!-- 베이스 -->
+                <rect x="36" y="100" width="48" height="14" rx="7" fill="#d4ccc0" stroke="#c4bbb0" stroke-width="1"/>
+                <!-- AR 홀로그램 투사 -->
+                <rect x="68" y="64" width="46" height="30" rx="6" fill="rgba(124,58,237,0.1)" stroke="#7c3aed" stroke-width="1">
+                  <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+                </rect>
+                <text x="91" y="77" font-family="sans-serif" font-size="5.5" fill="#4c1d95" text-anchor="middle" font-weight="600">AR 홀로그램</text>
+                <text x="91" y="86" font-family="sans-serif" font-size="5" fill="#7c3aed" text-anchor="middle">빔프로젝터 탑재</text>
+                <!-- 책 -->
+                <rect x="8" y="130" width="104" height="18" rx="3" fill="#e8dcc8"/>
+                <rect x="12" y="133" width="46" height="12" rx="2" fill="#fffef9"/>
+                <rect x="60" y="133" width="46" height="12" rx="2" fill="#faf8f2"/>
+                <rect x="57" y="132" width="4" height="14" rx="1.5" fill="#8b7355"/>
+              </svg>
+            </div>
+            <div class="roadmap-card-body">
+              <h3>일체형 AI 스마트 램프</h3>
+              <p class="roadmap-sub">플래그십 완성형 가전제품</p>
+              <p class="roadmap-desc">카메라, 스피커, 독립 칩셋이 내장된 완성형 가전제품. 빔프로젝터로 책 위에 AR 오버레이를 직접 투사하는 최종 플래그십 모델.</p>
+              <div class="roadmap-tags stage3-tags">
+                <span>온디바이스 AI</span><span>AR 빔프로젝터</span><span>스마트 조명</span><span>독립 칩셋</span>
+              </div>
+              <div class="roadmap-hw-spec">
+                <span class="rhs-label">공통 광학</span>
+                <span class="rhs-tag ir"><i class="fa-solid fa-wave-square"></i> IR 구조광</span>
+                <span class="rhs-tag ir"><i class="fa-solid fa-eye-slash"></i> IR 적외선</span>
+                <span class="rhs-tag dir"><i class="fa-solid fa-compress"></i> 초지향성</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= HEALTHCARE ======= -->
+  <section id="healthcare">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">헬스케어 & 웰니스</span>
+        <h2>북루민은 독서 도구를 넘어<br/>당신의 건강을 지킵니다</h2>
+        <p>디지털 인지 치료 · 수면 위생 · 예방의학 — 3가지 축의 과학적 건강 솔루션</p>
+      </div>
+
+      <div class="hc-categories">
+
+        <!-- ① 디지털 인지 치료 -->
+        <div class="hc-category">
+          <div class="hc-category-header">
+            <div class="hc-category-icon hc-icon-brain">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <div>
+              <div class="hc-category-label">① 디지털 인지 치료</div>
+              <h3 class="hc-category-title">뇌 건강</h3>
+            </div>
+          </div>
+          <div class="hc-cards">
+
+            <div class="hc-card">
+              <div class="hc-card-top">
+                <div class="hc-card-icon hc-card-icon-purple">
+                  <i class="fa-solid fa-user-nurse"></i>
+                </div>
+                <div class="hc-card-badges">
+                  <span class="hc-badge hc-badge-senior">시니어</span>
+                </div>
+              </div>
+              <h4>치매·경도인지장애 예방</h4>
+              <p>시니어층이 AI 북 버디와 책 내용으로 양방향 대화를 나누는 과정은 뇌 세포를 자극하는 <strong>비약물적 인지 재활 훈련</strong> 효과를 냅니다.</p>
+              <div class="hc-card-evidence">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span>인지 자극 훈련 → 신경가소성 활성화 → 치매 진행 억제</span>
+              </div>
+              <div class="hc-card-feature">
+                <span><i class="fa-solid fa-robot"></i> AI 북 버디 양방향 대화</span>
+                <span><i class="fa-solid fa-comments"></i> 책 기반 인지 문답 훈련</span>
+              </div>
+            </div>
+
+            <div class="hc-card">
+              <div class="hc-card-top">
+                <div class="hc-card-icon hc-card-icon-blue">
+                  <i class="fa-solid fa-child"></i>
+                </div>
+                <div class="hc-card-badges">
+                  <span class="hc-badge hc-badge-kids">키즈</span>
+                </div>
+              </div>
+              <h4>ADHD·집중력 장애 케어</h4>
+              <p>IR 구조광 및 시선 추적을 통한 비주얼 하이라이트 기능은 주의력이 산만한 아동·청소년을 위한 <strong>인지행동치료(CBT) 솔루션</strong>으로 활용 가능합니다.</p>
+              <div class="hc-card-evidence">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span>시선 유도 하이라이트 → 주의집중 강화 → CBT 보조 도구</span>
+              </div>
+              <div class="hc-card-feature">
+                <span><i class="fa-solid fa-wave-square"></i> IR 구조광 시선 추적</span>
+                <span><i class="fa-solid fa-highlighter"></i> 실시간 비주얼 하이라이트</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ② 수면 위생 & 멘탈 케어 -->
+        <div class="hc-category">
+          <div class="hc-category-header">
+            <div class="hc-category-icon hc-icon-sleep">
+              <i class="fa-solid fa-moon"></i>
+            </div>
+            <div>
+              <div class="hc-category-label">② 수면 위생 & 멘탈 케어</div>
+              <h3 class="hc-category-title">정신 건강</h3>
+            </div>
+          </div>
+          <div class="hc-cards">
+
+            <div class="hc-card">
+              <div class="hc-card-top">
+                <div class="hc-card-icon hc-card-icon-indigo">
+                  <i class="fa-solid fa-bed"></i>
+                </div>
+                <div class="hc-card-badges">
+                  <span class="hc-badge hc-badge-all">전 라인</span>
+                </div>
+              </div>
+              <h4>수면 호르몬(멜라토닌) 보호</h4>
+              <p>IR 적외선 야간 카메라를 통해 불을 완전히 끈 <strong>암전 상태에서도 독서가 가능</strong>하므로, 야간 블루라이트로 인한 수면 장애를 원천 차단합니다.</p>
+              <div class="hc-card-evidence">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span>블루라이트 Zero → 멜라토닌 분비 정상화 → 수면 질 향상</span>
+              </div>
+              <div class="hc-card-feature">
+                <span><i class="fa-solid fa-eye-slash"></i> IR 적외선 무가시광 촬영</span>
+                <span><i class="fa-solid fa-ban"></i> 블루라이트 완전 차단</span>
+              </div>
+            </div>
+
+            <div class="hc-card">
+              <div class="hc-card-top">
+                <div class="hc-card-icon hc-card-icon-teal">
+                  <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <div class="hc-card-badges">
+                  <span class="hc-badge hc-badge-all">전 라인</span>
+                </div>
+              </div>
+              <h4>심신 안정 효과</h4>
+              <p>맥락 맞춤형 AI BGM이 유저의 <strong>심박수와 스트레스 호르몬(코르티솔)을 낮추는</strong> 심리적 테라피 역할을 수행합니다.</p>
+              <div class="hc-card-evidence">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span>맥락 BGM 자극 → 부교감신경 활성화 → 코르티솔 감소</span>
+              </div>
+              <div class="hc-card-feature">
+                <span><i class="fa-solid fa-music"></i> 맥락 맞춤형 AI BGM</span>
+                <span><i class="fa-solid fa-spa"></i> 심리적 테라피 효과</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ③ 예방의학적 신체 보호 -->
+        <div class="hc-category">
+          <div class="hc-category-header">
+            <div class="hc-category-icon hc-icon-body">
+              <i class="fa-solid fa-shield-heart"></i>
+            </div>
+            <div>
+              <div class="hc-category-label">③ 예방의학적 신체 보호</div>
+              <h3 class="hc-category-title">안구 & 청각 건강</h3>
+            </div>
+          </div>
+          <div class="hc-cards">
+
+            <div class="hc-card">
+              <div class="hc-card-top">
+                <div class="hc-card-icon hc-card-icon-green">
+                  <i class="fa-solid fa-eye"></i>
+                </div>
+                <div class="hc-card-badges">
+                  <span class="hc-badge hc-badge-all">전 라인</span>
+                </div>
+              </div>
+              <h4>시력 저하·VDT 증후군 예방</h4>
+              <p>유저의 안구 피로도를 실시간으로 계산하는 <strong>정밀 조도 제어 및 블루라이트 차단</strong>으로 장시간 독서에도 시력을 보호합니다.</p>
+              <div class="hc-card-evidence">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span>실시간 조도 최적화 → 안구 피로 최소화 → VDT 증후군 예방</span>
+              </div>
+              <div class="hc-card-feature">
+                <span><i class="fa-solid fa-sliders"></i> 정밀 조도 자동 제어</span>
+                <span><i class="fa-solid fa-sun"></i> 블루라이트 필터링</span>
+              </div>
+            </div>
+
+            <div class="hc-card">
+              <div class="hc-card-top">
+                <div class="hc-card-icon hc-card-icon-orange">
+                  <i class="fa-solid fa-ear-listen"></i>
+                </div>
+                <div class="hc-card-badges">
+                  <span class="hc-badge hc-badge-all">전 라인</span>
+                </div>
+              </div>
+              <h4>소음성 난청·외이도염 예방</h4>
+              <p>늦은 밤 이어폰을 장시간 착용해 생기는 청각 손상을 <strong>초지향성 사운드 시스템(오픈 에어 방식)</strong>을 통해 완벽하게 예방합니다.</p>
+              <div class="hc-card-evidence">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span>이어폰 착용 Zero → 외이도 자극 없음 → 난청·외이도염 예방</span>
+              </div>
+              <div class="hc-card-feature">
+                <span><i class="fa-solid fa-volume-low"></i> 초지향성 오픈 에어 사운드</span>
+                <span><i class="fa-solid fa-headphones-simple"></i> 이어폰 불필요 설계</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 헬스케어 요약 바 -->
+      <div class="hc-summary">
+        <div class="hc-sum-item">
+          <i class="fa-solid fa-brain"></i>
+          <strong>인지 재활</strong>
+          <span>치매·ADHD 케어</span>
+        </div>
+        <div class="hc-sum-div"></div>
+        <div class="hc-sum-item">
+          <i class="fa-solid fa-moon"></i>
+          <strong>수면 보호</strong>
+          <span>멜라토닌·코르티솔</span>
+        </div>
+        <div class="hc-sum-div"></div>
+        <div class="hc-sum-item">
+          <i class="fa-solid fa-eye"></i>
+          <strong>안구 보호</strong>
+          <span>VDT 증후군 예방</span>
+        </div>
+        <div class="hc-sum-div"></div>
+        <div class="hc-sum-item">
+          <i class="fa-solid fa-ear-listen"></i>
+          <strong>청각 보호</strong>
+          <span>난청·외이도염 예방</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= IMAGE BREAK 2 : AR 독서 기술 ======= -->
+  <div class="img-break img-break-reverse">
+    <div class="img-break-inner">
+      <div class="img-break-text">
+        <p class="img-break-label">미래 확장 가능성</p>
+        <h3>"종이책 위에<br/>디지털 세계가<br/>펼쳐집니다"</h3>
+        <p>스마트폰을 책 위에 비추면 3D 인물 관계도, 세계관 일러스트, 역사 지도가 살아 움직입니다. 북 퀘스트, 프리미엄 스킨, AI 북 버디까지 — 북루민은 계속 진화합니다.</p>
+      </div>
+      <div class="img-break-photo">
+        <img src="images/ar-book-learning.jpg" alt="스마트폰으로 AR 증강현실 독서를 하는 학생들" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= FUTURE SCALABILITY ======= -->
+  <section id="future">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">미래 확장성</span>
+        <h2>북루민의 다음 단계</h2>
+        <p>재미(수집) · 감성(동반) · 수익 모델(상생)을 더하는 신의 한 수 3가지</p>
+      </div>
+
+      <div class="future-grid">
+
+        <!-- ① 북 퀘스트 -->
+        <article class="future-card card-quest">
+          <div class="future-header">
+            <div class="future-icon quest-icon">🗺️</div>
+            <div class="future-title-block">
+              <p class="future-num quest-num">① 게이밍 요소 접목</p>
+              <h3>북 퀘스트 &amp; 지식 도감</h3>
+              <p class="future-tagline"><i class="fa-solid fa-gamepad"></i> 독서 동기부여 시스템</p>
+            </div>
+          </div>
+          <div class="future-body">
+            <div>
+              <p class="future-desc">
+                책을 읽는 과정을 <strong>판타지 지도 탐험</strong>으로 시각화하여 완독률을 극대화합니다.
+                페이지를 넘길 때마다 안개가 걷히며 지도가 완성되고, 책 속 인물·키워드를 발견할 때마다
+                <strong>지식 도감 카드</strong>가 일러스트와 함께 수집됩니다.
+              </p>
+              <div class="future-points">
+                <div class="future-point quest-point">
+                  <i class="fa-solid fa-map"></i>
+                  <div><strong>지식의 지도 탐험</strong> — 읽은 페이지만큼 안개가 걷히는 탐험 시스템</div>
+                </div>
+                <div class="future-point quest-point">
+                  <i class="fa-solid fa-book-bookmark"></i>
+                  <div><strong>지식 도감 해제</strong> — 인물·이론 첫 발견 시 수집 카드 언락 (Unlock)</div>
+                </div>
+                <div class="future-point quest-point">
+                  <i class="fa-solid fa-trophy"></i>
+                  <div><strong>수집욕 + 성취감</strong> — 게임적 보상 루프로 자연스러운 완독 유도</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="quest-map-demo">
+                <p class="map-label">📖 『반지의 제왕』 탐험 지도</p>
+                <div class="map-row">
+                  <div class="map-tile clear">🏔️</div><div class="map-tile clear">🌲</div>
+                  <div class="map-tile clear">🏰</div><div class="map-tile fog">?</div><div class="map-tile fog">?</div>
+                </div>
+                <div class="map-row">
+                  <div class="map-tile clear">🧙</div><div class="map-tile active">⚔️</div>
+                  <div class="map-tile fog">?</div><div class="map-tile fog">?</div><div class="map-tile fog">?</div>
+                </div>
+                <div class="map-row">
+                  <div class="map-tile fog">?</div><div class="map-tile fog">?</div>
+                  <div class="map-tile fog">?</div><div class="map-tile fog">?</div><div class="map-tile fog">?</div>
+                </div>
+                <p class="map-label">📚 68/450 페이지 — 도감 12/38 수집</p>
+              </div>
+            </div>
+          </div>
+          <div class="future-effect quest-effect">
+            <i class="fa-solid fa-rocket"></i>
+            <div><strong>기대 효과</strong> — 아날로그 독서에 수집욕과 성취감을 자극하는 게임 요소를 더해, 사용자가 지루함 없이 책을 끝까지 읽도록 돕는 강력한 완독 페이스메이커 역할을 수행합니다.</div>
+          </div>
+        </article>
+
+        <!-- ② 크리에이터 프리미엄 스킨 -->
+        <article class="future-card card-creator">
+          <div class="future-header">
+            <div class="future-icon creator-icon">🎨</div>
+            <div class="future-title-block">
+              <p class="future-num creator-num">② 작가·출판사 상생</p>
+              <h3>크리에이터 프리미엄 스킨</h3>
+              <p class="future-tagline"><i class="fa-solid fa-store"></i> 새로운 IP 수익 모델</p>
+            </div>
+          </div>
+          <div class="future-body">
+            <div>
+              <p class="future-desc">
+                작가·출판사와 협업하여 독자가 <strong>작가가 의도한 완벽한 연출</strong> 속에서 책을 감상할 수 있는
+                프리미엄 서비스입니다. 작가가 직접 큐레이션한 <strong>오피셜 BGM</strong>과 세계관 고유 디자인이 AR 화면에 적용됩니다.
+              </p>
+              <div class="future-points">
+                <div class="future-point creator-point">
+                  <i class="fa-solid fa-music"></i>
+                  <div><strong>오피셜 BGM</strong> — 작가가 직접 참여한 공식 사운드트랙 자동 재생</div>
+                </div>
+                <div class="future-point creator-point">
+                  <i class="fa-solid fa-palette"></i>
+                  <div><strong>세계관 UI 커스텀</strong> — AR 화면이 해당 소설 고유 문양·색감으로 완전 변신</div>
+                </div>
+                <div class="future-point creator-point">
+                  <i class="fa-solid fa-handshake"></i>
+                  <div><strong>IP 상생 플랫폼</strong> — 크리에이터는 디지털 굿즈 수익, 독자는 최고의 몰입 경험</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="creator-demo">
+                <div class="skin-item active">
+                  <div class="skin-dot" style="background:linear-gradient(135deg,#7c3aed,#a78bfa)"></div>
+                  <div class="skin-info"><div class="skin-name">🔮 해리포터 공식 스킨</div><div class="skin-sub">호그와트 세계관 · 공식 OST</div></div>
+                  <span class="skin-badge premium">Premium</span>
+                </div>
+                <div class="skin-item">
+                  <div class="skin-dot" style="background:linear-gradient(135deg,#d97706,#fbbf24)"></div>
+                  <div class="skin-info"><div class="skin-name">🌙 나미야 잡화점 스킨</div><div class="skin-sub">히가시노 게이고 협업</div></div>
+                  <span class="skin-badge premium">Premium</span>
+                </div>
+                <div class="skin-item">
+                  <div class="skin-dot" style="background:linear-gradient(135deg,#059669,#34d399)"></div>
+                  <div class="skin-info"><div class="skin-name">📚 기본 북루민 스킨</div><div class="skin-sub">모든 책에 기본 적용</div></div>
+                  <span class="skin-badge free">Free</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="future-effect creator-effect">
+            <i class="fa-solid fa-chart-line"></i>
+            <div><strong>기대 효과</strong> — 독자는 작품에 완벽히 동화되는 몰입을 경험하고, 크리에이터는 IP를 활용한 새로운 디지털 굿즈 수익을 창출하는 <strong>출판 생태계 상생 플랫폼</strong>으로 진화합니다.</div>
+          </div>
+        </article>
+
+        <!-- ③ AI 북 버디 -->
+        <article class="future-card card-buddy">
+          <div class="future-header">
+            <div class="future-icon buddy-icon">🤖</div>
+            <div class="future-title-block">
+              <p class="future-num buddy-num">③ 감성형 러닝메이트</p>
+              <h3>AI 북 버디 (Book Buddy)</h3>
+              <p class="future-tagline"><i class="fa-solid fa-heart"></i> 창작 · 수집 · 커뮤니티 공유</p>
+            </div>
+          </div>
+          <div class="future-body">
+            <div>
+              <p class="future-desc">
+                혼자 하는 외로운 독서가 아닌, <strong>나를 가장 잘 이해하는 AI 친구</strong>와 함께 읽는 감성적 경험을 제공합니다.
+                사용자는 버디의 외형·성격·말투를 자유롭게 <strong>직접 창작</strong>하고,
+                완성된 버디를 <strong>버디 마켓을 통해 전 세계 북루민 사용자와 공유·거래</strong>할 수 있습니다.
+              </p>
+              <div class="future-points">
+                <div class="future-point buddy-point">
+                  <i class="fa-solid fa-wand-magic-sparkles"></i>
+                  <div><strong>감성 반응 AI</strong> — 책을 오래 안 넘기면 졸고, 슬픈 장면엔 먼저 말을 거는 정서적 동반자</div>
+                </div>
+                <div class="future-point buddy-point">
+                  <i class="fa-solid fa-pen-nib"></i>
+                  <div><strong>나만의 버디 창작</strong> — 외형·성격·말투·반응 스타일을 직접 설정해 세상에 단 하나뿐인 버디 제작</div>
+                </div>
+                <div class="future-point buddy-point">
+                  <i class="fa-solid fa-share-nodes"></i>
+                  <div><strong>버디 마켓 & 거래</strong> — 내가 만든 버디를 공유·거래하는 커뮤니티로 플랫폼 Lock-in 효과 창출</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="buddy-showcase">
+                <div class="buddy-card"><div class="buddy-avatar">🦉</div><div class="buddy-name">루미</div><div class="buddy-personality">침착한 학자</div></div>
+                <div class="buddy-card selected"><div class="buddy-avatar">🧚</div><div class="buddy-name">반짝이</div><div class="buddy-personality">호기심 요정</div></div>
+                <div class="buddy-card"><div class="buddy-avatar">🐻</div><div class="buddy-name">곰돌이</div><div class="buddy-personality">다정한 친구</div></div>
+                <div class="buddy-card"><div class="buddy-avatar">✨</div><div class="buddy-name">내 버디</div><div class="buddy-personality">직접 창작!</div></div>
+              </div>
+              <div class="buddy-community">
+                <i class="fa-solid fa-earth-asia"></i>
+                <div class="community-text">
+                  <h4>🌏 버디 마켓 (커뮤니티)</h4>
+                  <p>전 세계 독자가 만든 버디를 탐색하고 다운로드·거래하세요. 인기 버디 창작자는 크리에이터 수익도 얻을 수 있습니다.</p>
+                  <div class="community-stats">
+                    <div class="comm-stat"><strong>12,400+</strong> 공유된 버디</div>
+                    <div class="comm-stat"><strong>89개국</strong> 사용자</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="future-effect buddy-effect">
+            <i class="fa-solid fa-lock"></i>
+            <div><strong>기대 효과</strong> — 단순한 퀴즈/과외 튜터를 넘어 <strong>정서적 동반자</strong> 역할을 수행하며 앱의 Lock-in 효과와 체류 시간을 극적으로 늘려줍니다. 버디 마켓은 앱을 소셜 플랫폼으로 진화시킵니다.</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= IMAGE BREAK 3 : BGM 헤드폰 ======= -->
+  <div class="img-break img-break-accent">
+    <div class="img-break-inner">
+      <div class="img-break-photo img-break-photo-sm">
+        <img src="images/headphones-relaxing.jpg" alt="헤드폰으로 음악을 들으며 편안하게 쉬는 사람" loading="lazy" />
+      </div>
+      <div class="img-break-text">
+        <p class="img-break-label">AI BGM 경험</p>
+        <h3>"장면에 딱 맞는 음악이<br/>저절로 흘러나옵니다"</h3>
+        <p>긴박한 전투 장면엔 웅장한 오케스트라, 잔잔한 사색 장면엔 빗소리와 피아노 — 북루민 AI가 실시간으로 당신의 독서 감정에 맞춰 배경음악을 작곡합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= BM (수익 모델) ======= -->
+  <section id="bm">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">비즈니스 모델</span>
+        <h2>북루민의 수익 전략</h2>
+        <p>독자·작가·출판사 모두가 함께 성장하는 지속 가능한 생태계</p>
+      </div>
+
+      <div class="bm-grid">
+
+        <!-- BM 1: 구독 모델 -->
+        <div class="bm-card bm-subscription">
+          <div class="bm-icon"><i class="fa-solid fa-rotate"></i></div>
+          <div class="bm-badge">핵심 BM</div>
+          <h3>구독형 SaaS</h3>
+          <p class="bm-desc">AI 기능과 데이터 보관 기간을 티어별로 제공하는 구독 서비스</p>
+          <div class="bm-tiers">
+            <div class="bm-tier">
+              <div class="bm-tier-name free">Free</div>
+              <div class="bm-tier-price">무료</div>
+              <ul class="bm-tier-features">
+                <li><i class="fa-solid fa-check"></i> AI 대화 기본 제공</li>
+                <li><i class="fa-solid fa-check"></i> 원본 보관 1일</li>
+                <li><i class="fa-solid fa-check"></i> 기본 BGM</li>
+              </ul>
+            </div>
+            <div class="bm-tier featured-tier">
+              <div class="bm-tier-name standard">Standard</div>
+              <div class="bm-tier-price">월 구독</div>
+              <ul class="bm-tier-features">
+                <li><i class="fa-solid fa-check"></i> 고급 AI 대화·토론</li>
+                <li><i class="fa-solid fa-check"></i> 원본 보관 7일</li>
+                <li><i class="fa-solid fa-check"></i> AI BGM 전체</li>
+                <li><i class="fa-solid fa-check"></i> 북 퀘스트 풀버전</li>
+              </ul>
+            </div>
+            <div class="bm-tier">
+              <div class="bm-tier-name premium">Premium</div>
+              <div class="bm-tier-price">월 구독+</div>
+              <ul class="bm-tier-features">
+                <li><i class="fa-solid fa-check"></i> 전체 기능 무제한</li>
+                <li><i class="fa-solid fa-check"></i> 원본 보관 14일</li>
+                <li><i class="fa-solid fa-check"></i> 프리미엄 스킨 액세스</li>
+                <li><i class="fa-solid fa-check"></i> 버디 마켓 판매 권한</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- BM 2: 프리미엄 스킨 -->
+        <div class="bm-card bm-skin">
+          <div class="bm-icon"><i class="fa-solid fa-wand-sparkles"></i></div>
+          <div class="bm-badge bm-badge-purple">IP 수익</div>
+          <h3>프리미엄 스킨 마켓</h3>
+          <p class="bm-desc">출판사·작가와 협업한 공식 세계관 스킨을 일회성 또는 구독으로 판매</p>
+          <div class="bm-flow">
+            <div class="bm-flow-item">
+              <div class="bm-flow-icon"><i class="fa-solid fa-pen-nib"></i></div>
+              <span>작가·출판사<br/>스킨 제작</span>
+            </div>
+            <div class="bm-flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="bm-flow-item">
+              <div class="bm-flow-icon"><i class="fa-solid fa-store"></i></div>
+              <span>북루민 스킨<br/>마켓 출시</span>
+            </div>
+            <div class="bm-flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="bm-flow-item">
+              <div class="bm-flow-icon"><i class="fa-solid fa-coins"></i></div>
+              <span>수익 분배<br/>(작가+북루민)</span>
+            </div>
+          </div>
+          <div class="bm-highlight">
+            <i class="fa-solid fa-lightbulb"></i>
+            출판사와 작가에게 새로운 <strong>디지털 굿즈 IP 수익</strong>을 창출하는 상생 구조
+          </div>
+        </div>
+
+        <!-- BM 3: 하드웨어 판매 -->
+        <div class="bm-card bm-hardware">
+          <div class="bm-icon"><i class="fa-solid fa-microchip"></i></div>
+          <div class="bm-badge bm-badge-green">H/W 수익</div>
+          <h3>하드웨어 + 구독 번들</h3>
+          <p class="bm-desc">3단계 로드맵의 전용 하드웨어 판매 + 구독 번들로 높은 LTV 확보</p>
+          <div class="bm-hw-lineup">
+            <div class="bm-hw-item">
+              <span class="bm-hw-stage">1단계</span>
+              <span class="bm-hw-name">반사경 거치대</span>
+              <span class="bm-hw-price">저가형</span>
+            </div>
+            <div class="bm-hw-item featured-hw">
+              <span class="bm-hw-stage">2단계</span>
+              <span class="bm-hw-name">링 라이트 스탠드</span>
+              <span class="bm-hw-price">중가형</span>
+            </div>
+            <div class="bm-hw-item">
+              <span class="bm-hw-stage">3단계</span>
+              <span class="bm-hw-name">일체형 AI 램프</span>
+              <span class="bm-hw-price">프리미엄</span>
+            </div>
+          </div>
+          <div class="bm-highlight">
+            <i class="fa-solid fa-link"></i>
+            하드웨어 구매 시 <strong>구독 번들 할인</strong> 제공으로 락인 효과 강화
+          </div>
+        </div>
+
+        <!-- BM 4: 버디 마켓 -->
+        <div class="bm-card bm-buddy">
+          <div class="bm-icon"><i class="fa-solid fa-shop"></i></div>
+          <div class="bm-badge bm-badge-orange">커뮤니티 BM</div>
+          <h3>버디 마켓 거래 수수료</h3>
+          <p class="bm-desc">사용자가 창작한 AI 북 버디를 거래하는 마켓플레이스 운영 수수료</p>
+          <div class="bm-buddy-flow">
+            <div class="bm-buddy-step">
+              <div class="bm-buddy-num">1</div>
+              <p>사용자가 독창적인 버디 캐릭터 창작 (외형·성격·말투)</p>
+            </div>
+            <div class="bm-buddy-step">
+              <div class="bm-buddy-num">2</div>
+              <p>버디 마켓에 등록 후 다른 사용자에게 유·무료 공유 및 판매</p>
+            </div>
+            <div class="bm-buddy-step">
+              <div class="bm-buddy-num">3</div>
+              <p>거래 수수료 수취 → 플랫폼 성장 선순환</p>
+            </div>
+          </div>
+          <div class="bm-highlight">
+            <i class="fa-solid fa-lock"></i>
+            버디 투자 심리로 <strong>강력한 플랫폼 Lock-in</strong> 효과 달성
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BM 요약 배지 -->
+      <div class="bm-summary">
+        <div class="bm-sum-item">
+          <i class="fa-solid fa-rotate bm-sum-icon"></i>
+          <strong>구독 SaaS</strong>
+          <span>안정적 반복 수익</span>
+        </div>
+        <div class="bm-sum-divider"></div>
+        <div class="bm-sum-item">
+          <i class="fa-solid fa-wand-sparkles bm-sum-icon"></i>
+          <strong>스킨 마켓</strong>
+          <span>IP 상생 수익</span>
+        </div>
+        <div class="bm-sum-divider"></div>
+        <div class="bm-sum-item">
+          <i class="fa-solid fa-microchip bm-sum-icon"></i>
+          <strong>하드웨어</strong>
+          <span>단발 고마진 수익</span>
+        </div>
+        <div class="bm-sum-divider"></div>
+        <div class="bm-sum-item">
+          <i class="fa-solid fa-shop bm-sum-icon"></i>
+          <strong>버디 마켓</strong>
+          <span>커뮤니티 수익</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">자주 묻는 질문</span>
+        <h2>궁금한 점이 있으신가요?</h2>
+        <p>북루민에 대해 가장 많이 묻는 질문들을 모았습니다</p>
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>어떤 종이책이든 다 사용할 수 있나요?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>네, 세상 모든 종이책을 지원합니다. 소설, 전공 서적, 자기계발서, 어린이 그림책까지 — 카메라가 책 페이지를 인식할 수 있다면 장르와 언어에 관계없이 작동합니다. 현재 한국어·영어 우선 지원 후 다국어 확장을 계획하고 있습니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>책의 저작권이나 개인정보는 안전한가요?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>저작권 보호가 북루민의 핵심 원칙입니다. 카메라로 촬영된 책의 원본 텍스트는 AI 연산에 사용된 후 <strong>개인 보관함에 유예기간 동안만 저장</strong>됩니다. 무료 플랜은 1일, 스탠다드는 7일, 프리미엄은 14일이며, 기간이 만료되면 원본 데이터는 <strong>자동으로 완전 파기</strong>되어 복구가 불가능합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>스마트폰만 있으면 바로 사용할 수 있나요?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>1단계 출시 버전은 <strong>스마트폰 앱 하나로 즉시 시작</strong>할 수 있습니다. 저렴한 반사경 거치대만 있으면 전면 카메라로 책을 인식하거나, 기존 스마트폰을 책상 거치대에 고정하고 후면 카메라로도 바로 사용하실 수 있습니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>AI가 엉뚱한 답변(할루시네이션)을 하지는 않나요?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>북루민의 AI는 <strong>현재 펼쳐진 페이지의 실제 원본 텍스트 안에서만</strong> 답변하도록 설계되어 있습니다. RAG(검색 증강 생성) 기술을 적용해 AI가 임의로 내용을 지어내는 것을 원천 차단합니다. "이 책에는 없는 내용입니다"라고 솔직하게 알려주는 것이 북루민의 철학입니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>세 가지 제품 라인의 차이는 무엇인가요?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p><strong>키즈 라인(Kids)</strong>은 파스텔톤 라운드 디자인에 동화 구연 AI와 마스코트 피규어가 특징입니다. <strong>영&어덜트 라인(Pro)</strong>은 메탈릭 미니멀 디자인에 RGB 앰비언트 조명, 심층 토론 AI를 탑재해 데스크테리어를 완성합니다. <strong>시니어 라인(Warm)</strong>은 클래식한 원목 우드톤에 황색 아이케어 LED, 돋보기 기능, 다정한 말동무 AI가 특징입니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>BGM은 저작권 문제가 없나요? 어떻게 생성되나요?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>북루민의 배경음악은 기존 음원을 재생하는 것이 아니라 <strong>AI가 실시간으로 새롭게 작곡</strong>하는 방식입니다. 현재 페이지의 장르·감정선·분위기를 분석해 그 순간에만을 위한 오리지널 BGM을 생성하기 때문에 저작권 문제가 발생하지 않습니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>정식 출시는 언제인가요?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>현재 스마트폰 앱 1단계(앱 + 반사경 거치대)를 개발 중이며, <strong>베타 테스터를 우선 모집</strong>하여 시장 반응을 검증할 예정입니다. 정확한 출시 일정은 개발 진행 상황에 따라 순차적으로 공개될 예정입니다.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CTA ======= -->
+  <section id="status">
+    <div class="cta-bg">
+      <div class="orb orb-cta1"></div>
+      <div class="orb orb-cta2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-layout">
+        <!-- CTA 이미지 패널 -->
+        <div class="cta-photo-panel reveal">
+          <img src="images/book-pages-closeup.jpg" alt="따뜻한 황금빛 조명 아래 펼쳐진 책 페이지" loading="lazy" />
+          <div class="cta-photo-badge">
+            <i class="fa-solid fa-book-open"></i>
+            <span>세상 모든 종이책 지원</span>
+          </div>
+        </div>
+        <!-- CTA 텍스트 -->
+        <div class="cta-inner">
+          <div class="cta-badge"><i class="fa-solid fa-rocket"></i> 개발 진행 중</div>
+          <h2>독서의 미래,<br/>북루민이 만들어 갑니다</h2>
+          <p>AI와 종이책이 만나는 완전히 새로운 독서 경험.<br/>북루민은 현재 열심히 개발 중입니다.</p>
+          <div class="cta-status-cards">
+            <div class="cta-status-card">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <div>
+                <strong>1단계 앱</strong>
+                <span>개발 중</span>
+              </div>
+            </div>
+            <div class="cta-status-card">
+              <i class="fa-solid fa-flask"></i>
+              <div>
+                <strong>베타 테스트</strong>
+                <span>준비 중</span>
+              </div>
+            </div>
+            <div class="cta-status-card">
+              <i class="fa-solid fa-lightbulb"></i>
+              <div>
+                <strong>하드웨어 3종</strong>
+                <span>기획 중</span>
+              </div>
+            </div>
+          </div>
+          <a href="#roadmap" class="btn-cta-outline" onclick="document.getElementById('roadmap').scrollIntoView({behavior:'smooth'}); return false;">
+            <i class="fa-solid fa-map"></i> 로드맵 보기
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-icon">💡</span>
+            <span class="logo-text">Book<strong>Lumin</strong></span>
+          </a>
+          <p>종이책을 비추는 순간,<br />책 속의 지식이 살아 움직인다.</p>
+        </div>
+        <div class="footer-links">
+          <h4>서비스</h4>
+          <ul>
+            <li><a href="#diff">차별점</a></li>
+            <li><a href="#features">핵심 기능</a></li>
+            <li><a href="#lineup">제품 라인업</a></li>
+            <li><a href="#roadmap">로드맵</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>북루민</h4>
+          <ul>
+            <li><a href="#future">미래 확장성</a></li>
+            <li><a href="#bm">수익 모델</a></li>
+            <li><a href="#status">개발 현황</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="footerYear">2025</span> BookLumin · 북루민. All rights reserved.</p>
+        <p class="footer-tagline">"종이책과 AI의 가장 아름다운 만남"</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
